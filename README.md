@@ -7,7 +7,7 @@ How to run
 
 You need Java 17+ installed. Clone the repo and start the app:
 
-git clone https://github.com/YOUR-USERNAME/First-Java-CRUD-REST.git
+git clone https://github.com/vistula-team-project-73249/First-Java-CRUD-REST.git
 cd First-Java-CRUD-REST
 .\mvnw spring-boot:run
 
